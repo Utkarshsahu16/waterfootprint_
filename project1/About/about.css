@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+}
+
+#minicircle {
+    transition: scale cubic-bezier(0.19, 1, 0.22, 1) 1s;
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    z-index: 99999;
+    border-radius: 50%;
+    background-color: #888;
+    transition: transform ease-out 0.2s;
+}
+
+#hero {
+    position: relative;
+    color: black;
+    width: 100%;
+    height: 100vh;
+    background-color: #fff;
+}
+
+#nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 5%;
+    color: white;
+    background-color: #211b1b;
+    height: 80px;
+    align-items: center;
+}
+
+#nav img {
+    width: 100px;
+    height: auto;
+}
+
+#nav h4 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+#nav a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #fff;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+}
+
+.link a {
+    padding: 10px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.link {
+    transition: opacity 400ms ease-in, transform 400ms ease-in;
+    transform-origin: right;
+}
+
+.link a:hover {
+    background-color: #555;
+    color: white;
+}
+
+.inactive {
+    opacity: 0;
+    transform: scaleX(0);
+    transform-origin: right;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown button {
+    background-color: #211b1b;
+    color: white;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #000000;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #0087fe;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover button {
+    background-color: #555;
+}
+
+/* Translate element css */
+.bg{
+    background-color: #474e5d;
+}
+.translate_element{
+    background-color: #474e5d;
+    margin-left:87%;
+}
+
+.about-section {
+    width: 100%;
+    padding: 20px 5%;
+    text-align: center;
+    background-color: #474e5d;
+    color: white;
+}
+
+.team-heading {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 2rem;
+}
+
+.row, .row2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 10px;
+}
+
+.column {
+    flex: 33.33%;
+    max-width: 33.33%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: #f1f1f1;
+    margin: 16px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.3);
+}
+
+.container {
+    padding: 16px;
+}
+
+.title {
+    color: grey;
+    font-size: 18px;
+}
+
+.button {
+    border: none;
+    outline: 0;
+    display: inline-block;
+    padding: 8px;
+    color: white;
+    background-color: #211b1b;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+
+.button:hover {
+    background-color: #555;
+}
+
+.blank {
+    color: white;
+}
+
+/* Footer styles */
+.endFooter {
+    min-height: 20vh;
+    background: #211b1b;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer img {
+    margin: 10px 0;
+}
+
+.footer a {
+    color: #fff;
+    margin: 0 8px;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #00bcd4;
+}
+
+.footer p {
+    margin: 10px 0 0 0;
+    font-size: 0.9rem;
+}
+
+/* Keyframes fix */
+@keyframes animateWaves {
+    0% {
+        background-position-x: 1000px;
+    }
+    100% {
+        background-position-x: 0px;
+    }
+}
+
+@keyframes animate {
+    0% {
+        background-position-x: -1000px;
+    }
+    100% {
+        background-position-x: 0px;
+    }
+}
